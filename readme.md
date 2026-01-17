@@ -80,6 +80,3 @@ A production-ready **Retrieval-Augmented Generation (RAG)** application built wi
 └── chroma_db/             # Local vector database storage (not committed)
 ```
 
-## 📜 License
-
-This project is licensed under the MIT License.
